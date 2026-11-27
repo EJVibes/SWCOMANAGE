@@ -1,7 +1,7 @@
-/* Swift Connect — database: fares (synced from Operations Portal 2026-11-14) */
+/* Swift Connect — database: fares (synced from Operations Portal 2026-11-27) */
 window.DB_SEED_FARES = {
   "Notts & Derby (Purple Line / Robin Hood)": {
-    "opExPerBus": 418.11,
+    "opExPerBus": 420.35,
     "tickets": [
       {
         "name": "Adult Single",
@@ -102,7 +102,7 @@ window.DB_SEED_FARES = {
     ]
   },
   "Telford & Wrekin (Hadley / Wellington / PRH)": {
-    "opExPerBus": 383.17,
+    "opExPerBus": 383.13,
     "tickets": [
       {
         "name": "Adult Single",
@@ -191,7 +191,7 @@ window.DB_SEED_FARES = {
     ]
   },
   "West Midlands & Black Country (Dudley / Willenhall / X807)": {
-    "opExPerBus": 460.54,
+    "opExPerBus": 460.5,
     "tickets": [
       {
         "name": "Adult Single",
@@ -268,7 +268,7 @@ window.DB_SEED_FARES = {
     ]
   },
   "South London (Elmers End / TfL)": {
-    "opExPerBus": 455.93,
+    "opExPerBus": 455.89,
     "tickets": [
       {
         "name": "Adult Single (Hopper)",
@@ -321,7 +321,7 @@ window.DB_SEED_FARES = {
     ]
   },
   "Wales & UT Coach (Talbot Green / Wrexham / Colwyn Bay)": {
-    "opExPerBus": 476.8,
+    "opExPerBus": 476.76,
     "tickets": [
       {
         "name": "Adult Single",
@@ -386,7 +386,7 @@ window.DB_SEED_FARES = {
     ]
   },
   "Swift Connecting Railway": {
-    "opExPerBus": 2839.09,
+    "opExPerBus": 2839.06,
     "tickets": [
       {
         "name": "End-to-End Single",
@@ -451,11 +451,11 @@ window.DB_SEED_FARES = {
     ]
   },
   "East Anglia (Cromer / Fakenham / Lincs)": {
-    "opExPerBus": 403.19,
+    "opExPerBus": 403.15,
     "tickets": []
   },
   "Other Depots (Unzoned)": {
-    "opExPerBus": 464.53,
+    "opExPerBus": 453.83,
     "opExAuto": true,
     "unzoned": true,
     "tickets": []
@@ -594,7 +594,7 @@ window.DB_SEED_FARES = {
   "Swift Connect Yard (SWCO)": {
     "companyCode": "SWCO",
     "companyName": "Swift Connect Yard",
-    "opExPerBus": 574.32,
+    "opExPerBus": 525.41,
     "opExAuto": true,
     "tickets": [],
     "competitors": []
@@ -602,7 +602,7 @@ window.DB_SEED_FARES = {
   "Swift Connect Retrofit Yard (SWRY)": {
     "companyCode": "SWRY",
     "companyName": "Swift Connect Retrofit Yard",
-    "opExPerBus": 87.1,
+    "opExPerBus": 102.95,
     "opExAuto": true,
     "tickets": [],
     "competitors": []
@@ -610,7 +610,7 @@ window.DB_SEED_FARES = {
   "Swift Connecting East Midlands (SWCE)": {
     "companyCode": "SWCE",
     "companyName": "Swift Connecting East Midlands",
-    "opExPerBus": 418.11,
+    "opExPerBus": 420.35,
     "opExAuto": true,
     "tickets": [
       {
@@ -753,7 +753,7 @@ window.DB_SEED_FARES = {
   "Swift Connecting Railway (SCRY)": {
     "companyCode": "SCRY",
     "companyName": "Swift Connecting Railway",
-    "opExPerBus": 2839.09,
+    "opExPerBus": 2839.06,
     "opExAuto": true,
     "tickets": [
       {
@@ -872,7 +872,7 @@ window.DB_SEED_FARES = {
   "Swift Connecting Wales (SWCW)": {
     "companyCode": "SWCW",
     "companyName": "Swift Connecting Wales",
-    "opExPerBus": 476.8,
+    "opExPerBus": 476.76,
     "opExAuto": true,
     "tickets": [
       {
@@ -1015,7 +1015,7 @@ window.DB_SEED_FARES = {
   "Swift Connecting Staffordshire (SWST)": {
     "companyCode": "SWST",
     "companyName": "Swift Connecting Staffordshire",
-    "opExPerBus": 436.09,
+    "opExPerBus": 436.06,
     "opExAuto": true,
     "tickets": [
       {
@@ -1140,7 +1140,7 @@ window.DB_SEED_FARES = {
   "Swift Connexions West Midlands (SWWM)": {
     "companyCode": "SWWM",
     "companyName": "Swift Connexions West Midlands",
-    "opExPerBus": 476.54,
+    "opExPerBus": 476.5,
     "opExAuto": true,
     "tickets": [
       {
@@ -1313,7 +1313,7 @@ window.DB_SEED_FARES = {
   "Swift Connecting South London (SWCL)": {
     "companyCode": "SWCL",
     "companyName": "Swift Connecting South London",
-    "opExPerBus": 455.93,
+    "opExPerBus": 455.89,
     "opExAuto": true,
     "tickets": [
       {
@@ -1438,7 +1438,7 @@ window.DB_SEED_FARES = {
   "Swift Connecting East Anglia (SWEA)": {
     "companyCode": "SWEA",
     "companyName": "Swift Connecting East Anglia",
-    "opExPerBus": 403.19,
+    "opExPerBus": 403.15,
     "opExAuto": true,
     "tickets": [
       {
@@ -1569,7 +1569,7 @@ window.DB_SEED_FARES = {
   "Wrekin Connect (WRCO)": {
     "companyCode": "WRCO",
     "companyName": "Wrekin Connect",
-    "opExPerBus": 383.6,
+    "opExPerBus": 383.56,
     "opExAuto": true,
     "tickets": [
       {
