@@ -1,5 +1,96 @@
-/* Swift Connect — database: transactions (synced from Operations Portal 2026-11-14) */
+/* Swift Connect — database: transactions (synced from Operations Portal 2026-11-27) */
 window.DB_SEED_TRANSACTIONS = [
+  {
+    "date": "2026-11-27",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-26 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-26",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-25 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-25",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-24 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-24",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-23 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-23",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-22 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-22",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-21 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-21",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-20 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-20",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-19 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-19",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-18 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-18",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-17 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-17",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-16 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-16",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-15 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
+  {
+    "date": "2026-11-15",
+    "amount": 143774.2069192758,
+    "type": "Income",
+    "category": "Depot Operations",
+    "notes": "Daily net profit for 2026-11-14 (after 25% tax) — Inc £556,180.75 / Exp £364,481.81"
+  },
   {
     "date": "2026-11-14",
     "amount": 144543.68013356155,
